@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Loodgieter Amsterdam & CV Service 24/7 — Geen voorrijkosten</title>
+  <meta name="description" content="Betrouwbare loodgieter in Amsterdam. Binnen 30–60 minuten ter plaatse. Geen voorrijkosten. Vaste prijzen. 24/7 bereikbaar. 5.0★ uit 524+ reviews." />
+  <link rel="preconnect" href="https://api.fontshare.com" />
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-display@700,600,500,400&f[]=satoshi@400,500,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <div class="nav__inner container">
+    <a href="#" class="nav__logo">
+      <span class="logo-mark">LA</span>
+      <div class="logo-text">
+        <span class="logo-primary">Loodgieter Amsterdam</span>
+        <span class="logo-sub">CV Service 24/7</span>
+      </div>
+    </a>
+    <ul class="nav__links">
+      <li><a href="#diensten" data-i18n="nav.services">Diensten</a></li>
+      <li><a href="#tarieven" data-i18n="nav.pricing">Tarieven</a></li>
+      <li><a href="#reviews" data-i18n="nav.reviews">Reviews</a></li>
+      <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+    </ul>
+    <div class="nav__actions">
+      <button class="lang-toggle" id="langToggle" aria-label="Toggle language">
+        <span id="langNL" class="lang-active">NL</span><span class="lang-sep">/</span><span id="langEN">EN</span>
+      </button>
+      <a href="tel:+31640682258" class="btn btn--ghost btn--sm" data-i18n="nav.call">Bel direct</a>
+      <a href="#offerte" class="btn btn--accent btn--sm" data-i18n="nav.quote">Offerte</a>
+    </div>
+    <button class="nav__burger" id="navBurger" aria-label="Menu openen" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="nav__mobile" id="navMobile" aria-hidden="true">
+    <ul>
+      <li><a href="#diensten" data-i18n="nav.services">Diensten</a></li>
+      <li><a href="#tarieven" data-i18n="nav.pricing">Tarieven</a></li>
+      <li><a href="#reviews" data-i18n="nav.reviews">Reviews</a></li>
+      <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+    </ul>
+    <div class="nav__mobile-ctas">
+      <a href="tel:+31640682258" class="btn btn--ghost btn--full" data-i18n="nav.call">Bel direct</a>
+      <a class="btn btn--accent btn--full wa-link" data-msg="Hallo! Ik wil graag contact opnemen via de website." href="#" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero__grain"></div>
+  <div class="hero__photo-panel" aria-hidden="true">
+    <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1400&q=80" alt="" loading="eager" fetchpriority="high" />
+  </div>
+  <div class="container hero__inner">
+    <div class="hero__content reveal-item">
+      <p class="section-label" data-i18n="hero.label">Amsterdam's vertrouwde loodgieter</p>
+      <h1 class="hero__title">
+        <span data-i18n="hero.title1">Lekkage? CV-storing?</span><br>
+        <em data-i18n="hero.title2">Binnen 30–60 min ter plaatse.</em>
+      </h1>
+      <p class="hero__sub reveal-item" data-i18n="hero.sub">Geen voorrijkosten. Vaste prijzen. 24/7 bereikbaar. Erkend installatiebedrijf.</p>
+      <div class="hero__ctas reveal-item">
+        <a href="tel:+31640682258" class="btn btn--accent btn--lg">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+          <span data-i18n="hero.cta.call">Bel direct</span>
+        </a>
+        <a class="btn btn--outline btn--lg wa-link" data-msg="Hallo! Ik wil graag een loodgieter aanvragen. Kunt u mij helpen?" href="#" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          WhatsApp
+        </a>
+      </div>
+    </div>
+    <div class="hero__stats reveal-item">
+      <div class="stat-card">
+        <div class="stat-card__num"><span class="countup" data-target="5.0" data-decimals="1">0.0</span><span class="stat-unit">★</span></div>
+        <div class="stat-card__label" data-i18n="stats.rating">Google Rating</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-card__num"><span class="countup" data-target="524" data-decimals="0">0</span><span class="stat-unit">+</span></div>
+        <div class="stat-card__label" data-i18n="stats.reviews">Beoordelingen</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-card__num"><span class="countup" data-target="14" data-decimals="0">0</span><span class="stat-unit">+</span></div>
+        <div class="stat-card__label" data-i18n="stats.years">Jaar ervaring</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-card__num"><span>30–60</span></div>
+        <div class="stat-card__label" data-i18n="stats.arrival">Min. ter plaatse</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE FORM -->
+<section class="quote-section" id="offerte">
+  <div class="container">
+    <p class="section-label reveal-item" data-i18n="quote.label">02 / OFFERTE</p>
+    <h2 class="section-title reveal-item" data-i18n="quote.title">Direct een offerte aanvragen</h2>
+    <div class="quote-form-wrapper reveal-item">
+      <!-- Progress -->
+      <div class="form-progress" id="formProgress" aria-label="Formulier stappen">
+        <div class="progress-step is-active" data-step="1">
+          <span class="ps-dot">1</span>
+          <span class="ps-label" data-i18n="form.step1.label">Dienst</span>
+        </div>
+        <div class="progress-line"></div>
+        <div class="progress-step" data-step="2">
+          <span class="ps-dot">2</span>
+          <span class="ps-label" data-i18n="form.step2.label">Details</span>
+        </div>
+        <div class="progress-line"></div>
+        <div class="progress-step" data-step="3">
+          <span class="ps-dot">3</span>
+          <span class="ps-label" data-i18n="form.step3.label">Contact</span>
+        </div>
+      </div>
+
+      <form class="quote-form" id="quoteForm" novalidate>
+
+        <!-- STEP 1 -->
+        <div class="form-step is-active" id="step1">
+          <h3 class="step-title" data-i18n="form.step1.title">Welke dienst heeft u nodig?</h3>
+          <div class="service-grid">
+            <label class="service-card">
+              <input type="radio" name="service" value="CV-Ketel" />
+              <div class="service-card__inner">
+                <div class="service-card__icon">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="12" cy="12" r="4"/><path d="M12 8v1M12 15v1M8 12h1M15 12h1"/></svg>
+                </div>
+                <span class="service-card__name" data-i18n="form.service.boiler">CV-Ketel</span>
+              </div>
+            </label>
+            <label class="service-card">
+              <input type="radio" name="service" value="Ontstoppen" />
+              <div class="service-card__inner">
+                <div class="service-card__icon">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 3v18"/><path d="M8 7l4-4 4 4"/><path d="M8 17l4 4 4-4"/></svg>
+                </div>
+                <span class="service-card__name" data-i18n="form.service.drain">Ontstoppen</span>
+              </div>
+            </label>
+            <label class="service-card">
+              <input type="radio" name="service" value="Lekkage" />
+              <div class="service-card__inner">
+                <div class="service-card__icon">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 2C6 9 4 13 4 16a8 8 0 0016 0c0-3-2-7-8-14z"/></svg>
+                </div>
+                <span class="service-card__name" data-i18n="form.service.leak">Lekkage</span>
+              </div>
+            </label>
+            <label class="service-card">
+              <input type="radio" name="service" value="Sanitair" />
+              <div class="service-card__inner">
+                <div class="service-card__icon">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 19h16"/><path d="M8 19V9a4 4 0 018 0v10"/></svg>
+                </div>
+                <span class="service-card__name" data-i18n="form.service.sanitary">Sanitair</span>
+              </div>
+            </label>
+            <label class="service-card">
+              <input type="radio" name="service" value="Badkamer" />
+              <div class="service-card__inner">
+                <div class="service-card__icon">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h16v4a4 4 0 01-4 4H8a4 4 0 01-4-4v-4z"/><path d="M6 12V7a3 3 0 016 0v5"/></svg>
+                </div>
+                <span class="service-card__name" data-i18n="form.service.bathroom">Badkamer</span>
+              </div>
+            </label>
+            <label class="service-card">
+              <input type="radio" name="service" value="Spoed / Anders" />
+              <div class="service-card__inner service-card__inner--emergency">
+                <div class="service-card__icon">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                </div>
+                <span class="service-card__name" data-i18n="form.service.emergency">Spoed / Anders</span>
+              </div>
+            </label>
+          </div>
+          <p class="form-error" id="err-service" hidden data-i18n="form.error.service">Kies een dienst om door te gaan.</p>
+          <div class="form-nav">
+            <button type="button" class="btn btn--accent btn--lg" id="nextStep1" data-i18n="form.next">Volgende stap →</button>
+          </div>
+        </div>
+
+        <!-- STEP 2 -->
+        <div class="form-step" id="step2" hidden>
+          <h3 class="step-title" data-i18n="form.step2.title">Hoe urgent is het?</h3>
+          <div class="urgency-grid">
+            <label class="urgency-card">
+              <input type="radio" name="urgency" value="Spoed nu" />
+              <div class="urgency-card__inner">
+                <span class="urgency-icon" aria-hidden="true">🚨</span>
+                <span class="urgency-name" data-i18n="form.urgency.now">Spoed nu</span>
+                <span class="urgency-sub" data-i18n="form.urgency.now.sub">Binnen 30–60 min</span>
+              </div>
+            </label>
+            <label class="urgency-card">
+              <input type="radio" name="urgency" value="Deze week" />
+              <div class="urgency-card__inner">
+                <span class="urgency-icon" aria-hidden="true">📅</span>
+                <span class="urgency-name" data-i18n="form.urgency.week">Deze week</span>
+                <span class="urgency-sub" data-i18n="form.urgency.week.sub">Op afspraak</span>
+              </div>
+            </label>
+            <label class="urgency-card">
+              <input type="radio" name="urgency" value="Vrijblijvende offerte" />
+              <div class="urgency-card__inner">
+                <span class="urgency-icon" aria-hidden="true">💬</span>
+                <span class="urgency-name" data-i18n="form.urgency.quote">Vrijblijvende offerte</span>
+                <span class="urgency-sub" data-i18n="form.urgency.quote.sub">Vergelijk & plan</span>
+              </div>
+            </label>
+          </div>
+          <p class="form-error" id="err-urgency" hidden data-i18n="form.error.urgency">Kies een urgentie om door te gaan.</p>
+          <div class="form-field">
+            <label for="description" data-i18n="form.description.label">Omschrijf uw probleem</label>
+            <textarea id="description" name="description" rows="4" placeholder="Bijv. mijn ketel geeft foutcode E1 en de verwarming doet het niet meer…"></textarea>
+          </div>
+          <div class="form-field">
+            <label data-i18n="form.photos.label">Foto's toevoegen <span class="label-opt" data-i18n="form.photos.optional">(optioneel, max 5)</span></label>
+            <div class="photo-upload" id="photoUpload">
+              <button type="button" class="photo-zone" id="photoZone" aria-label="Foto's uploaden">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="18" height="13" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 16l-5-5-8 8"/><path d="M14 21h7"/></svg>
+                <span data-i18n="form.photos.drop">Klik om foto's toe te voegen</span>
+                <small data-i18n="form.photos.formats">JPG, PNG, HEIC – max 10 MB per foto</small>
+              </button>
+              <input type="file" id="photoInput" accept="image/*" multiple style="display:none" aria-label="Selecteer foto's" />
+              <div class="photo-preview" id="photoPreview"></div>
+            </div>
+          </div>
+          <div class="form-nav">
+            <button type="button" class="btn btn--ghost btn--lg" id="prevStep2" data-i18n="form.back">← Terug</button>
+            <button type="button" class="btn btn--accent btn--lg" id="nextStep2" data-i18n="form.next">Volgende stap →</button>
+          </div>
+        </div>
+
+        <!-- STEP 3 -->
+        <div class="form-step" id="step3" hidden>
+          <h3 class="step-title" data-i18n="form.step3.title">Uw contactgegevens</h3>
+          <div class="form-field">
+            <label for="fname" data-i18n="form.name.label">Naam *</label>
+            <input type="text" id="fname" name="name" autocomplete="name" required placeholder="Uw volledige naam" />
+            <p class="form-error" id="err-name" hidden data-i18n="form.error.name">Vul uw naam in.</p>
+          </div>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="phone" data-i18n="form.phone.label">Telefoon *</label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel" required placeholder="+31 6 12345678" />
+              <p class="form-error" id="err-phone" hidden data-i18n="form.error.phone">Vul een geldig telefoonnummer in.</p>
+            </div>
+            <div class="form-field">
+              <label for="email" data-i18n="form.email.label">E-mail <span class="label-opt" data-i18n="form.email.optional">(optioneel)</span></label>
+              <input type="email" id="email" name="email" autocomplete="email" placeholder="u@voorbeeld.nl" />
+            </div>
+          </div>
+          <div class="form-nav">
+            <button type="button" class="btn btn--ghost btn--lg" id="prevStep3" data-i18n="form.back">← Terug</button>
+            <button type="submit" class="btn btn--accent btn--lg btn--submit">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              <span data-i18n="form.submit">Verstuur via WhatsApp</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- CONFIRMATION -->
+        <div class="form-step form-confirm" id="stepConfirm" hidden>
+          <div class="confirm-icon" aria-hidden="true">
+            <svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </div>
+          <h3 data-i18n="form.confirm.title">WhatsApp opent zich!</h3>
+          <p data-i18n="form.confirm.text">Uw offerteverzoek is klaar. WhatsApp opent met uw bericht ingevuld. U kunt daar ook direct foto's bijvoegen.</p>
+          <div class="confirm-note">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>
+            <p data-i18n="form.confirm.photos">Foto's kunt u direct in het WhatsApp-gesprek bijvoegen nadat dit is geopend.</p>
+          </div>
+          <button type="button" class="btn btn--ghost btn--lg" id="resetForm" data-i18n="form.confirm.reset">Nieuw verzoek</button>
+        </div>
+
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services-section" id="diensten">
+  <div class="container">
+    <p class="section-label reveal-item" data-i18n="services.label">01 / DIENSTEN</p>
+    <h2 class="section-title reveal-item" data-i18n="services.title">Wat kunnen wij voor u doen?</h2>
+    <div class="services-grid">
+      <article class="service-item reveal-item">
+        <div class="service-item__num" aria-hidden="true">01</div>
+        <!-- Replace: swap background of .service-item__img--boiler with real photo -->
+        <div class="service-item__img service-item__img--boiler" role="img" aria-label="CV ketel"></div>
+        <div class="service-item__content">
+          <h3 data-i18n="services.boiler.title">CV Ketel Installatie & Onderhoud</h3>
+          <p data-i18n="services.boiler.desc">Repareren, onderhouden en installeren van alle ketelmerken. Drukverlies, foutcodes, koude radiatoren. 2 jaar garantie.</p>
+          <a href="#offerte" class="service-item__link" data-i18n="services.cta">Offerte aanvragen →</a>
+        </div>
+      </article>
+      <article class="service-item reveal-item">
+        <div class="service-item__num" aria-hidden="true">02</div>
+        <!-- Replace: swap background of .service-item__img--drain with real photo -->
+        <div class="service-item__img service-item__img--drain" role="img" aria-label="Riool ontstopping"></div>
+        <div class="service-item__content">
+          <h3 data-i18n="services.drain.title">Riool Ontstopping</h3>
+          <p data-i18n="services.drain.desc">Hogedrukreiniging en camera-inspectie. Verzakte leidingen, wortelgroei, rioolstank vakkundig opgelost.</p>
+          <a href="#offerte" class="service-item__link" data-i18n="services.cta">Offerte aanvragen →</a>
+        </div>
+      </article>
+      <article class="service-item reveal-item">
+        <div class="service-item__num" aria-hidden="true">03</div>
+        <!-- Replace: swap background of .service-item__img--leak with real photo -->
+        <div class="service-item__img service-item__img--leak" role="img" aria-label="Lekkage opsporing"></div>
+        <div class="service-item__content">
+          <h3 data-i18n="services.leak.title">Lekkage Opsporing & Reparatie</h3>
+          <p data-i18n="services.leak.desc">Thermografie, ultrasoon, druktest. Geen onnodig hak- of breekwerk. Snel en precies gevonden.</p>
+          <a href="#offerte" class="service-item__link" data-i18n="services.cta">Offerte aanvragen →</a>
+        </div>
+      </article>
+      <article class="service-item reveal-item">
+        <div class="service-item__num" aria-hidden="true">04</div>
+        <!-- Replace: swap background of .service-item__img--bathroom with real photo -->
+        <div class="service-item__img service-item__img--bathroom" role="img" aria-label="Badkamer renovatie"></div>
+        <div class="service-item__content">
+          <h3 data-i18n="services.bathroom.title">Badkamer Renovatie</h3>
+          <p data-i18n="services.bathroom.desc">Compleet leidingwerk, sanitair, tegelwerk en waterdichte afwerking. Van plan tot oplevering.</p>
+          <a href="#offerte" class="service-item__link" data-i18n="services.cta">Offerte aanvragen →</a>
+        </div>
+      </article>
+      <article class="service-item reveal-item">
+        <div class="service-item__num" aria-hidden="true">05</div>
+        <!-- Replace: swap background of .service-item__img--sanitary with real photo -->
+        <div class="service-item__img service-item__img--sanitary" role="img" aria-label="Sanitair installaties"></div>
+        <div class="service-item__content">
+          <h3 data-i18n="services.sanitary.title">Sanitair Installaties</h3>
+          <p data-i18n="services.sanitary.desc">Kranen, toiletten, wasbakken, douchegoten, sifons. Vakkundig gemonteerd, lekvrij gegarandeerd.</p>
+          <a href="#offerte" class="service-item__link" data-i18n="services.cta">Offerte aanvragen →</a>
+        </div>
+      </article>
+      <article class="service-item service-item--emergency reveal-item">
+        <div class="service-item__num" aria-hidden="true">06</div>
+        <!-- Replace: swap background of .service-item__img--emergency with real photo -->
+        <div class="service-item__img service-item__img--emergency" role="img" aria-label="Spoedservice 24/7"></div>
+        <div class="service-item__content">
+          <h3 data-i18n="services.emergency.title">Spoedservice 24/7</h3>
+          <p data-i18n="services.emergency.desc">Gesprongen leiding, overstroming, acute storing. Binnen 30–60 minuten ter plaatse, dag en nacht.</p>
+          <a href="tel:+31640682258" class="service-item__link service-item__link--accent" data-i18n="services.emergency.cta">Bel nu direct →</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why-section" id="waarom">
+  <div class="container">
+    <p class="section-label reveal-item" data-i18n="why.label">03 / WAAROM WIJ</p>
+    <h2 class="section-title section-title--light reveal-item" data-i18n="why.title">Waarom kiezen Amsterdammers voor ons?</h2>
+    <div class="why-grid">
+      <div class="why-item reveal-item">
+        <div class="why-item__stat">24/7</div>
+        <h3 data-i18n="why.247.title">Altijd bereikbaar</h3>
+        <p data-i18n="why.247.desc">Dag en nacht, weekends en feestdagen. Spoed? Wij zijn er.</p>
+      </div>
+      <div class="why-item reveal-item">
+        <div class="why-item__stat">€0</div>
+        <h3 data-i18n="why.nofee.title">Geen voorrijkosten</h3>
+        <p data-i18n="why.nofee.desc">Vaste, transparante prijzen zonder verrassingen achteraf.</p>
+      </div>
+      <div class="why-item reveal-item">
+        <div class="why-item__stat">14+</div>
+        <h3 data-i18n="why.years.title">Jaar ervaring</h3>
+        <p data-i18n="why.years.desc">Gecertificeerd team. VCA, Erkend Installatiebedrijf, volledig verzekerd.</p>
+      </div>
+      <div class="why-item reveal-item">
+        <div class="why-item__stat">2J</div>
+        <h3 data-i18n="why.warranty.title">Garantie</h3>
+        <p data-i18n="why.warranty.desc">2 jaar garantie op installaties. 30 dagen op ontstopping.</p>
+      </div>
+      <div class="why-item reveal-item">
+        <div class="why-item__stat">AMS</div>
+        <h3 data-i18n="why.local.title">Lokale experts</h3>
+        <p data-i18n="why.local.desc">Wij kennen Amsterdam van binnen en van buiten. Altijd snel ter plaatse.</p>
+      </div>
+      <div class="why-item reveal-item">
+        <div class="why-item__stat">524+</div>
+        <h3 data-i18n="why.reviews.title">5-sterren reviews</h3>
+        <p data-i18n="why.reviews.desc">Meer dan 524 tevreden klanten gingen u voor op Google.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing-section" id="tarieven">
+  <div class="container">
+    <p class="section-label reveal-item" data-i18n="pricing.label">04 / TARIEVEN</p>
+    <h2 class="section-title reveal-item" data-i18n="pricing.title">Transparante vaste prijzen</h2>
+    <p class="section-sub reveal-item" data-i18n="pricing.sub">Geen verborgen kosten. Geen voorrijkosten. Prijs bevestigd vóór aanvang van het werk.</p>
+    <div class="pricing-table-wrap reveal-item">
+      <table class="pricing-table">
+        <thead>
+          <tr>
+            <th data-i18n="pricing.th.service">Dienst</th>
+            <th data-i18n="pricing.th.price">Prijs</th>
+            <th class="hide-mobile" data-i18n="pricing.th.type">Type</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td data-i18n="pricing.row1">Loodgieter Service</td>
+            <td class="price-cell">€ 85<span class="price-unit" data-i18n="pricing.per.hour">/uur</span></td>
+            <td class="hide-mobile"><span class="price-badge price-badge--hour" data-i18n="pricing.per.hour.label">Per uur</span></td>
+            <td><a class="btn btn--accent btn--sm wa-price-btn" data-service="Loodgieter Service" data-price="€ 85/uur" href="#" target="_blank" rel="noopener" data-i18n="pricing.order">Aanvragen</a></td>
+          </tr>
+          <tr>
+            <td data-i18n="pricing.row2">Ontstoppen Keuken & Badkamer Afvoer</td>
+            <td class="price-cell">€ 170</td>
+            <td class="hide-mobile"><span class="price-badge" data-i18n="pricing.fixed">Vaste prijs</span></td>
+            <td><a class="btn btn--accent btn--sm wa-price-btn" data-service="Ontstoppen Keuken & Badkamer Afvoer" data-price="€ 170" href="#" target="_blank" rel="noopener" data-i18n="pricing.order">Aanvragen</a></td>
+          </tr>
+          <tr>
+            <td data-i18n="pricing.row3">Toilet Ontstoppen</td>
+            <td class="price-cell">€ 210</td>
+            <td class="hide-mobile"><span class="price-badge" data-i18n="pricing.fixed">Vaste prijs</span></td>
+            <td><a class="btn btn--accent btn--sm wa-price-btn" data-service="Toilet Ontstoppen" data-price="€ 210" href="#" target="_blank" rel="noopener" data-i18n="pricing.order">Aanvragen</a></td>
+          </tr>
+          <tr>
+            <td data-i18n="pricing.row4">Hoofdriool Ontstoppen</td>
+            <td class="price-cell">€ 290</td>
+            <td class="hide-mobile"><span class="price-badge" data-i18n="pricing.fixed">Vaste prijs</span></td>
+            <td><a class="btn btn--accent btn--sm wa-price-btn" data-service="Hoofdriool Ontstoppen" data-price="€ 290" href="#" target="_blank" rel="noopener" data-i18n="pricing.order">Aanvragen</a></td>
+          </tr>
+          <tr>
+            <td data-i18n="pricing.row5">CV-Ketel Onderhoud</td>
+            <td class="price-cell">€ 140</td>
+            <td class="hide-mobile"><span class="price-badge" data-i18n="pricing.fixed">Vaste prijs</span></td>
+            <td><a class="btn btn--accent btn--sm wa-price-btn" data-service="CV-Ketel Onderhoud" data-price="€ 140" href="#" target="_blank" rel="noopener" data-i18n="pricing.order">Aanvragen</a></td>
+          </tr>
+          <tr>
+            <td data-i18n="pricing.row6">Sanibroyeur Reparatie</td>
+            <td class="price-cell">€ 180</td>
+            <td class="hide-mobile"><span class="price-badge" data-i18n="pricing.fixed">Vaste prijs</span></td>
+            <td><a class="btn btn--accent btn--sm wa-price-btn" data-service="Sanibroyeur Reparatie" data-price="€ 180" href="#" target="_blank" rel="noopener" data-i18n="pricing.order">Aanvragen</a></td>
+          </tr>
+          <tr>
+            <td data-i18n="pricing.row7">Gasproblemen Oplossen</td>
+            <td class="price-cell">€ 175</td>
+            <td class="hide-mobile"><span class="price-badge" data-i18n="pricing.fixed">Vaste prijs</span></td>
+            <td><a class="btn btn--accent btn--sm wa-price-btn" data-service="Gasproblemen Oplossen" data-price="€ 175" href="#" target="_blank" rel="noopener" data-i18n="pricing.order">Aanvragen</a></td>
+          </tr>
+          <tr>
+            <td data-i18n="pricing.row8">Lekdetectie incl. Volledig Rapport</td>
+            <td class="price-cell">€ 445</td>
+            <td class="hide-mobile"><span class="price-badge" data-i18n="pricing.fixed">Vaste prijs</span></td>
+            <td><a class="btn btn--accent btn--sm wa-price-btn" data-service="Lekdetectie incl. Volledig Rapport" data-price="€ 445" href="#" target="_blank" rel="noopener" data-i18n="pricing.order">Aanvragen</a></td>
+          </tr>
+          <tr class="pricing-table__highlight">
+            <td data-i18n="pricing.row9">CV-Ketel Vervangen</td>
+            <td class="price-cell">€ 1950</td>
+            <td class="hide-mobile"><span class="price-badge" data-i18n="pricing.fixed">Vaste prijs</span></td>
+            <td><a class="btn btn--accent btn--sm wa-price-btn" data-service="CV-Ketel Vervangen" data-price="€ 1950" href="#" target="_blank" rel="noopener" data-i18n="pricing.order">Aanvragen</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="pricing-surcharge reveal-item">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>
+      <p data-i18n="pricing.surcharge">Toeslagen: na 17:00 <strong>+50%</strong> · Zaterdag <strong>+50%</strong> · Zondag & feestdagen <strong>+100%</strong> · Werkdagen 08:00–17:00</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process-section" id="werkwijze">
+  <div class="container">
+    <p class="section-label reveal-item" data-i18n="process.label">05 / WERKWIJZE</p>
+    <h2 class="section-title reveal-item" data-i18n="process.title">Van probleem naar oplossing</h2>
+    <div class="process-visual reveal-item">
+      <img src="https://images.unsplash.com/photo-1574864572890-e50ca58a5de3?auto=format&fit=crop&w=1400&q=80" alt="Gecertificeerde monteur bij u thuis" loading="lazy" />
+    </div>
+    <div class="process-steps">
+      <div class="process-step reveal-item">
+        <div class="process-step__num" aria-hidden="true">01</div>
+        <div class="process-step__body">
+          <h3 data-i18n="process.step1.title">Melden</h3>
+          <p data-i18n="process.step1.desc">Bel of WhatsApp ons. Wij reageren direct en stellen de juiste vragen om u zo snel mogelijk te helpen.</p>
+        </div>
+      </div>
+      <div class="process-step reveal-item">
+        <div class="process-step__num" aria-hidden="true">02</div>
+        <div class="process-step__body">
+          <h3 data-i18n="process.step2.title">Beoordelen</h3>
+          <p data-i18n="process.step2.desc">We beoordelen uw situatie en geven een vaste prijs vóór aanvang. Geen verassingen op de factuur.</p>
+        </div>
+      </div>
+      <div class="process-step reveal-item">
+        <div class="process-step__num" aria-hidden="true">03</div>
+        <div class="process-step__body">
+          <h3 data-i18n="process.step3.title">Monteur komt</h3>
+          <p data-i18n="process.step3.desc">Binnen 30–60 minuten staat onze gecertificeerde monteur bij u op de stoep, met al het benodigde materiaal.</p>
+        </div>
+      </div>
+      <div class="process-step reveal-item">
+        <div class="process-step__num" aria-hidden="true">04</div>
+        <div class="process-step__body">
+          <h3 data-i18n="process.step4.title">Opgelost met garantie</h3>
+          <p data-i18n="process.step4.desc">Het probleem wordt vakkundig verholpen. U ontvangt een factuur en garantie op het uitgevoerde werk.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews-section" id="reviews">
+  <div class="container">
+    <div class="reviews-header">
+      <div>
+        <p class="section-label reveal-item" data-i18n="reviews.label">06 / REVIEWS</p>
+        <h2 class="section-title section-title--light reveal-item" data-i18n="reviews.title">Wat zeggen onze klanten?</h2>
+      </div>
+      <div class="reviews-badge reveal-item">
+        <div class="reviews-badge__stars" aria-label="5 sterren">★★★★★</div>
+        <div class="reviews-badge__score">5.0</div>
+        <div class="reviews-badge__count" data-i18n="reviews.count">524+ reviews</div>
+        <a href="https://search.google.com/local/writereview?placeid=ChIJlx3r_2KeBGcRidYqk_PYSYo" target="_blank" rel="noopener" class="reviews-badge__link" data-i18n="reviews.write">Schrijf een review ↗</a>
+      </div>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card reveal-item">
+        <div class="review-card__stars" aria-label="5 sterren">★★★★★</div>
+        <blockquote data-i18n="reviews.r1">"Excellent service! They did a great job replacing my old boiler last year. Communication via WhatsApp was easy."</blockquote>
+        <cite>— Mimis Plessas</cite>
+      </div>
+      <div class="review-card reveal-item">
+        <div class="review-card__stars" aria-label="5 sterren">★★★★★</div>
+        <blockquote data-i18n="reviews.r2">"Toppers! Binnen één dag een nieuwe cv-ketel geplaatst. Erg goede prijs en heel vriendelijk geholpen!"</blockquote>
+        <cite>— Damiaan Goetstouwers</cite>
+      </div>
+      <div class="review-card reveal-item">
+        <div class="review-card__stars" aria-label="5 sterren">★★★★★</div>
+        <blockquote data-i18n="reviews.r3">"Eerlijke mannen, doen hun werk goed, veel extra controleren. Transparantie in het geven van de prijs. Super blij mee!"</blockquote>
+        <cite>— Ismail Ilgun</cite>
+      </div>
+      <div class="review-card reveal-item">
+        <div class="review-card__stars" aria-label="5 sterren">★★★★★</div>
+        <blockquote data-i18n="reviews.r4">"Wij hadden een lekkage in de avond. Op aanraden van de buurman contact opgenomen, zij hebben ons geholpen tegen een redelijk tarief."</blockquote>
+        <cite>— Maryam Aharchi</cite>
+      </div>
+      <div class="review-card reveal-item">
+        <div class="review-card__stars" aria-label="5 sterren">★★★★★</div>
+        <blockquote data-i18n="reviews.r5">"Transparent evaluation and pricing, no surprises or hidden costs, prompt onsite service."</blockquote>
+        <cite>— Anthony Li</cite>
+      </div>
+      <div class="review-card reveal-item">
+        <div class="review-card__stars" aria-label="5 sterren">★★★★★</div>
+        <blockquote data-i18n="reviews.r6">"Amazing service! They reacted very quickly. Truly saved me from being left without heating in cold weather."</blockquote>
+        <cite>— Alena Sokolova</cite>
+      </div>
+      <div class="review-card reveal-item">
+        <div class="review-card__stars" aria-label="5 sterren">★★★★★</div>
+        <blockquote data-i18n="reviews.r7">"Hele aardige mannen. Sprongen bij met alle plezier en veel inzet."</blockquote>
+        <cite>— Boilerfix</cite>
+      </div>
+      <div class="review-card reveal-item">
+        <div class="review-card__stars" aria-label="5 sterren">★★★★★</div>
+        <blockquote data-i18n="reviews.r8">"Quickly resolved the issue and didn't try to charge for the sake of it. Would recommend."</blockquote>
+        <cite>— Katie Johnson</cite>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WERKGEBIED -->
+<section class="werkgebied-section" id="werkgebied">
+  <div class="container">
+    <p class="section-label reveal-item" data-i18n="werkgebied.label">07 / WERKGEBIED</p>
+    <h2 class="section-title reveal-item" data-i18n="werkgebied.title">Actief in heel Amsterdam & omgeving</h2>
+    <div class="werkgebied-banner reveal-item">
+      <img src="https://images.unsplash.com/photo-1534351590666-13e3e96b5017?auto=format&fit=crop&w=1400&q=80" alt="Amsterdam grachten" loading="lazy" />
+    </div>
+    <div class="werkgebied-inner">
+      <div class="werkgebied-districts reveal-item">
+        <ul class="district-list">
+          <li>Amsterdam Centrum</li>
+          <li>Amsterdam Oost</li>
+          <li>Amsterdam Zuid</li>
+          <li>Amsterdam West</li>
+          <li>Amsterdam Noord</li>
+          <li>IJburg</li>
+          <li>De Pijp</li>
+          <li>Oud-Zuid</li>
+          <li>Zuidoost</li>
+          <li>Amstelveen</li>
+          <li>Diemen</li>
+          <li>Zaandam</li>
+        </ul>
+        <p class="werkgebied-note" data-i18n="werkgebied.note">Buiten dit gebied? Neem contact op, wij kijken graag mee.</p>
+        <a href="tel:+31640682258" class="btn btn--accent btn--lg" data-i18n="werkgebied.cta">Bel voor uw wijk →</a>
+      </div>
+      <div class="werkgebied-map reveal-item">
+        <!-- Simple SVG map placeholder — replace with iframe or real map if desired -->
+        <svg class="ams-map" viewBox="0 0 400 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schematische kaart werkgebied Amsterdam">
+          <rect width="400" height="320" fill="#F0EDE6" rx="8"/>
+          <circle cx="200" cy="155" r="110" fill="none" stroke="#D9D4C9" stroke-width="14"/>
+          <circle cx="200" cy="155" r="75" fill="none" stroke="#D9D4C9" stroke-width="10"/>
+          <circle cx="200" cy="155" r="42" fill="none" stroke="#D9D4C9" stroke-width="7"/>
+          <line x1="200" y1="40" x2="200" y2="270" stroke="#D9D4C9" stroke-width="1.5" stroke-dasharray="5,5"/>
+          <line x1="85" y1="155" x2="315" y2="155" stroke="#D9D4C9" stroke-width="1.5" stroke-dasharray="5,5"/>
+          <line x1="122" y1="72" x2="278" y2="238" stroke="#D9D4C9" stroke-width="1.5" stroke-dasharray="5,5"/>
+          <line x1="278" y1="72" x2="122" y2="238" stroke="#D9D4C9" stroke-width="1.5" stroke-dasharray="5,5"/>
+          <circle cx="200" cy="155" r="7" fill="#FF5A1F"/>
+          <text x="200" y="150" text-anchor="middle" fill="#0E1316" font-size="13" font-family="'Clash Display', sans-serif" font-weight="700">Amsterdam</text>
+          <text x="200" y="166" text-anchor="middle" fill="#FF5A1F" font-size="10" font-family="'Satoshi', sans-serif" letter-spacing="1">Loodgieter 24/7</text>
+          <text x="200" y="285" text-anchor="middle" fill="#6B7378" font-size="10" font-family="'Satoshi', sans-serif">Werkgebied: Amsterdam + omgeving</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer" id="contact">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <div class="nav__logo footer__logo">
+        <span class="logo-mark">LA</span>
+        <div class="logo-text">
+          <span class="logo-primary">Loodgieter Amsterdam</span>
+          <span class="logo-sub">CV Service 24/7</span>
+        </div>
+      </div>
+      <p data-i18n="footer.tagline">Uw betrouwbare loodgieter in Amsterdam. Dag en nacht bereikbaar.</p>
+      <div class="footer__certs">
+        <span data-i18n="footer.cert1">VCA-gecertificeerd</span>
+        <span data-i18n="footer.cert2">Erkend Installatiebedrijf</span>
+        <span data-i18n="footer.cert3">Volledig verzekerd</span>
+      </div>
+    </div>
+    <div class="footer__contact">
+      <h4 data-i18n="footer.contact.title">Contact</h4>
+      <ul>
+        <li><a href="tel:+31640682258">+31 6 40 68 22 58</a></li>
+        <li><a href="mailto:info@cvloodgieter.nl">info@cvloodgieter.nl</a></li>
+        <li>Westerkade 8F<br>1015 XC Amsterdam</li>
+        <li>KvK: 99853795</li>
+      </ul>
+    </div>
+    <div class="footer__links">
+      <h4 data-i18n="footer.links.title">Navigatie</h4>
+      <ul>
+        <li><a href="#diensten" data-i18n="nav.services">Diensten</a></li>
+        <li><a href="#tarieven" data-i18n="nav.pricing">Tarieven</a></li>
+        <li><a href="#reviews" data-i18n="nav.reviews">Reviews</a></li>
+        <li><a href="#werkgebied" data-i18n="footer.area">Werkgebied</a></li>
+        <li><a href="#offerte" data-i18n="footer.quote">Offerte aanvragen</a></li>
+      </ul>
+    </div>
+    <div class="footer__emergency">
+      <h4 data-i18n="footer.emergency.title">Spoed nodig?</h4>
+      <p data-i18n="footer.emergency.sub">24/7 bereikbaar</p>
+      <a href="tel:+31640682258" class="btn btn--accent btn--lg">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+        <span data-i18n="footer.call">Bel direct</span>
+      </a>
+      <a class="btn btn--ghost-light btn--lg wa-link" data-msg="Hallo! Ik wil graag contact opnemen via de website." href="#" target="_blank" rel="noopener">
+        WhatsApp
+      </a>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <div class="container footer__bottom-inner">
+      <p>© 2025 Loodgieter Amsterdam & CV Service 24/7 · KvK 99853795</p>
+      <p data-i18n="footer.hours">Werkdagen 08:00–17:00 · Spoed 24/7</p>
+    </div>
+  </div>
+</footer>
+
+<!-- MOBILE STICKY BAR -->
+<div class="mobile-bar" id="mobileBar" aria-label="Snel contact">
+  <a href="tel:+31640682258" class="mobile-bar__btn mobile-bar__btn--call">
+    <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+    <span data-i18n="mobile.call">Bel direct</span>
+  </a>
+  <a class="mobile-bar__btn mobile-bar__btn--wa wa-link" data-msg="Hallo! Ik wil graag een loodgieter aanvragen. Kunt u mij helpen?" href="#" target="_blank" rel="noopener">
+    <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <span>WhatsApp</span>
+  </a>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
